@@ -1,0 +1,161 @@
+Endpoint:
+
+
+user:
+
+http://localhost:3000/users/register
+http://localhost:3000/users/login
+
+{
+  "email": "test@mail.com",
+  "password": "mypassword"
+}
+
+
+enseignant:
+
+POST http://localhost:3000/enseignants
+
+{
+    "nomprof": "Rakoto",
+    "prenomprof": "Jean",
+    "statut": "vacataire",
+    "grade": "Docteur"
+}
+
+
+GET http://localhost:3000/enseignants
+
+GET http://localhost:3000/enseignants/1
+
+PATCH http://localhost:3000/enseignants/1
+
+{
+    "statut": "permanant",
+    "grade": "Professeur"
+}
+
+DELETE http://localhost:3000/enseignants/1
+
+
+
+
+
+etudiant:
+
+POST http://localhost:3000/etudiants
+
+{
+  "anneeU": "2024-2025",
+  "lieu": "Antananarivo",
+  "mention": "Informatique",
+  "parcours": "GB",
+  "niveau": "L3",
+  "effectif": 120,
+  "groupeET": "G1",
+  "groupeED": "G2",
+  "groupeEP": "G3"
+}
+
+GET http://localhost:3000/etudiants
+
+GET http://localhost:3000/etudiants/1
+
+PATCH http://localhost:3000/etudiants/1
+
+{
+  "effectif": 150,
+  "niveau": "M1"
+}
+
+DELETE http://localhost:3000/etudiants/1
+
+
+capacite:
+
+GET http://localhost:3000/capacite
+
+GET http://localhost:3000/capacite/1
+
+PATCH http://localhost:3000/capacite/1
+
+{
+  "et": 150,
+  "ep": 180
+}
+
+vhoraires:
+
+http://localhost:3000/vhoraire/
+
+{
+    "et": 100,
+    "ed": 30,
+    "ep": 5
+}
+
+matiere:
+
+POST http://localhost:3000/matieres
+
+{
+  "nomMatiere": "Programmation Web",
+  "uniteEnseignement": "UE01",
+  "semestre": "S5",
+  "volumeHoraire": 45,
+  "idhoraire": 1,
+  "idprof": 1,
+  "idetudiant": 1
+}
+
+
+POST http://localhost:3000/montants
+
+{
+  "grade": "Docteur",
+  "tarif": 2500.50
+}
+
+GET http://localhost:3000/montants
+
+GET http://localhost:3000/montants/1
+
+PATCH http://localhost:3000/montants/1
+
+
+montants:
+
+POST http://localhost:3000/montants
+{
+  "grade": "Docteur",
+  "tarif": 2500.50
+}
+
+GET http://localhost:3000/montants
+
+GET http://localhost:3000/montants/1
+
+PATCH http://localhost:3000/montants/1
+
+DELETE http://localhost:3000/montants/1
+
+
+deconte:
+
+POST http://localhost:3000/decomptes
+
+{
+  "idprof": 1,
+  "idMatiere": 1,
+  "idtarif": 1
+}
+
+
+GET http://localhost:3000/decomptes
+
+PATCH http://localhost:3000/decomptes/1
+
+DELETE http://localhost:3000/decomptes/1
+
+
+
